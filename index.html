@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Hardware - Proyecto Final</title>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Tienda de Componentes</h1>
+        
+        <div id="grilla-productos" class="grilla"></div>
+
+        <div class="panel-resultados">
+            <h2>Tu Carrito</h2>
+            <ul id="lista-carrito"></ul>
+            <h3 id="total-compra">Total: $0</h3>
+            
+            <div id="formulario-checkout">
+                <h3>Datos de envío</h3>
+                <input type="text" id="nombre-cliente" value="Leandro" placeholder="Nombre completo">
+                <input type="email" id="email-cliente" value="leandro@email.com" placeholder="Correo electrónico">
+                <input type="text" id="direccion-cliente" value="Av. Siempre Viva 123" placeholder="Dirección">
+                <button id="btn-comprar">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+[
+    { "id": 1, "tipo": "procesador", "nombre": "AMD Ryzen 5", "precio": 150, "img": "../assets/ryzen5.webp" },
+    { "id": 2, "tipo": "procesador", "nombre": "Intel Core i5", "precio": 170, "img": "../assets/corei5.webp" },
+    { "id": 3, "tipo": "gpu", "nombre": "Radeon RX 570", "precio": 120, "img": "../assets/rx570.webp" },
+    { "id": 4, "tipo": "gpu", "nombre": "NVIDIA RTX 3060", "precio": 300, "img": "../assets/rtx3060.webp" }
+]

@@ -1,0 +1,106 @@
+/* --- ESTILOS GENERALES --- */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #121212; /* Fondo oscuro */
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+}
+
+h1, h2, h3 {
+    color: #4da6ff; /* Azul tecnológico */
+}
+
+/* --- GRILLA DE PRODUCTOS --- */
+.grilla {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 30px;
+}
+
+.producto-card {
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    padding: 15px;
+    border-radius: 8px;
+    width: 180px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    border-color: #4da6ff;
+}
+
+.producto-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain; /* Para que la imagen no se deforme */
+    background-color: #fff; /* Fondo blanco por si la imagen tiene transparencias */
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/* --- BOTONES E INPUTS --- */
+button {
+    background-color: #4da6ff;
+    color: #121212;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #3388dd;
+}
+
+#formulario-checkout {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin-top: 20px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background-color: #2a2a2a;
+    color: white;
+}
+
+/* --- CARRITO --- */
+#lista-carrito li {
+    background-color: #2a2a2a;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#lista-carrito button {
+    width: auto;
+    background-color: #ff4d4d;
+    color: white;
+    padding: 5px 10px;
+}
